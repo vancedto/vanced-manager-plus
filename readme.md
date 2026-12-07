@@ -1,4 +1,4 @@
-# RV Manager Plus 3.0 🚀
+F# RV Manager Plus 3.0 🚀
 
 *__Disclaimer:__ This project is an independent application inspired by the classic Vanced Manager concept. It is not affiliated with, endorsed by, or connected to any official ReVanced projects or trademark owners. This is a community-driven tool designed for better app management, installation, and updates.*
 
